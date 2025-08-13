@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chocolate Factory</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to The Chocolate Factory</h1>
+    <p>Discover our delicious chocolate creations!</p>
+  </header>
+
+  <main id="chocolates">
+    <div class="chocolate" onclick="showChocolateDetails('dark')">
+      <img src="https://via.placeholder.com/250x150?text=Dark+Chocolate" alt="Dark Chocolate" />
+      <h2>Dark Chocolate</h2>
+    </div>
+    <div class="chocolate" onclick="showChocolateDetails('milk')">
+      <img src="https://via.placeholder.com/250x150?text=Milk+Chocolate" alt="Milk Chocolate" />
+      <h2>Milk Chocolate</h2>
+    </div>
+    <div class="chocolate" onclick="showChocolateDetails('white')">
+      <img src="https://via.placeholder.com/250x150?text=White+Chocolate" alt="White Chocolate" />
+      <h2>White Chocolate</h2>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <img id="modalImage" src="" alt="" />
+      <p id="modalDescription"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 The Chocolate Factory. Made with ❤️</p>
+  </fo
